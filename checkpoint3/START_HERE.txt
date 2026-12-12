@@ -40,7 +40,6 @@ WASHINGTON THROUGH PuTTY
 4. For a Washington baseline, before adding extra indexes, run:
    tee washington_baseline.txt
    SOURCE 05_baseline.sql;
-   notee
    This runs Q1, Q3, Q4, Q5 and Q10 four times apiece and prints EXPLAIN and
    SHOW PROFILES. For each set, discard the first SELECT duration and take
    the median of the next three. Ignore durations for EXPLAIN. Rerun this file
@@ -73,7 +72,7 @@ PRESENTATION DEMO
 FILES
 data/                 Nine cleaned CSVs, ready for 02_load.sql.
 prepare_csvs.py       Optional rebuild from the eight original project CSVs.
-                      Example: python prepare_csvs.py original_csvs data
+                      Example: python prepare_csvs.py original_csv data
 01_create_tables.sql  Nine tables and their constraints.
 02_load.sql           Lab 1 style CSV import and row counts.
 03_queries.sql        Ten numbered Level 2 queries used in the report.

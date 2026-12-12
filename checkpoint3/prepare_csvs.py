@@ -1,6 +1,6 @@
 from pathlib import Path
 import csv
-import sys
+import sys  # we actually didn't use this at all, but I'll still include it for transparencies sake.
 
 # Run only to rebuild the ready-to-load CSVs from the eight original files.
 source = Path(sys.argv[1])
